@@ -1,0 +1,224 @@
+/*
+    GUÍA ESTILOS:
+    0. RESET
+    1. LAYOUT
+    2. TIPO GENERICO
+    3. PARTES DE WEB
+    4. LISTA
+    5. FORMULARIO
+    6. ANIMACIONES
+*/
+
+/* COLORES:
+    color1= #2c3e50
+    color2= #33495e
+    color3= #34998db
+    color4= #fff
+*/
+
+/* 0. RESET */
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/* 1. LAYOUT */
+
+body {
+    text-align: center;
+    font: 300 20px/1.7 'Roboto Condensed' ;
+}
+
+.header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}  
+
+.tarifas {
+    text-align: left ;
+}
+
+.list-services {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start; 
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.list-services figure{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column;
+    position: relative; 
+    z-index: 1; 
+}
+
+.list-services figure img {
+    max-width: 150px;
+    max-height: 150px;
+    width: 100%;
+    height: auto;
+    border-radius: 50%; 
+}
+
+.list-services figure figcaption {
+    position: relative;
+    top: -40px; 
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* 2. TIPO GENERICO */
+.header {
+    height: 100vh;
+    background: url(../img/headimg.jpg) no-repeat center top;
+    background-size: cover;
+}
+
+.navbar {
+    height: 63px;
+    background: #2c3e50;
+}
+
+.navbar a {
+    color: #fff;
+    padding: 0 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font: 20px 'Stint Ultra Condensed' ;
+}
+
+.title {
+    margin-bottom: 40px ;
+    font: 60px 'Stint Ultra Condensed';
+    text-transform: uppercase;
+}
+.p{
+    margin-bottom: 40px;
+}
+
+.btn {
+    border: 2px solid #fff;
+    padding: 10px 40px ;
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+}
+
+/* 3. PARTES DE WEB */
+.content {
+    padding: 80px 0; 
+}
+.who {
+    background: #2c3e50 ;
+    color: #fff;
+}
+.who p {
+    max-width: 1055px ;
+    margin: 0 auto;
+}
+
+.services{
+    background: #34495e;
+    color: #fff;
+}
+
+.tarifas {
+    background: url(../img/tarifas.jpg) no-repeat center top;
+    background-size: cover;
+    color: #fff; 
+}
+
+.tarifas p {
+    max-width: 450px ;
+}
+
+.contain {
+    max-width: 1055px;
+    margin: 0 auto;
+}
+
+.localization {
+    color: #34495e;
+    padding-bottom: 0;
+}
+.localization .map img {
+    max-width:  100%;
+    width: 100%;
+}
+
+/* 3. LISTA */
+
+.list-services figure {
+    position: relative; 
+    width: 150px;
+    height: 200px; 
+}
+
+.list-services figure img {
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+}
+
+.list-services figure figcaption {
+    position: relative;
+    top: 20px; 
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+}
